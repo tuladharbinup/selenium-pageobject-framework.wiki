@@ -2,7 +2,12 @@
 
 
 simple Selenium Framework utilizing page object model
+
+***
+
 How to setup and run:
+***
+
 
 This framework uses Java 1.8, selenium web driver 3.X, maven, apache POI, testNG and geckodriverv0.14.0 for firefox.
 
@@ -12,7 +17,7 @@ geekoDriverPath = src\\resources\\geckodriverv0.14.0.exe
 
 by opening configuration file located at /src/com/binupjewelry/config/GlobalConfig.properties
 
-**_Recommended to import via eclipse as existing Maven project. _**
-If needed, update <dependency> in pom.xml
+**Recommended to import via eclipse as existing Maven project. **
+If needed, update dependency in pom.xml
 
 Run sample test case "SearchAndBuyRingTest.java" as TestNG test.
