@@ -20,4 +20,6 @@ by opening configuration file located at /src/com/binupjewelry/config/GlobalConf
 **Recommended to import via eclipse as existing Maven project. **
 If needed, update dependency in pom.xml
 
-Run sample test case "SearchAndBuyRingTest.java" as TestNG test.
+Run sample test case "SearchAndBuyRingTest.java" as TestNG test.![POM structure](https://cloud.githubusercontent.com/assets/10625539/26386581/67f4a074-3ffc-11e7-9dc4-37c712cfb6aa.png)
+
+
